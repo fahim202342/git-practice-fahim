@@ -4,9 +4,22 @@ Simple Introduction Project
 # Name
 Md Fahim Alom
 
-# Project Description 
-This is a basic project that demonstrates:
-- Printing the developer's name
-- Printing today's date
+## 📌 Project Description
+This project demonstrates:
+- Basic Python functions
+- Modular programming using `utils.py`
+- Git branching and commits practice
 
-It is created as a simple practice project to understand basic programming structure and file organization.
+---
+
+## 🚀 Features
+- Add two numbers
+- Subtract two numbers
+- Multiply two numbers
+
+---
+
+## ▶️ How to Run
+
+```bash
+python main.py
