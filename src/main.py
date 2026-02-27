@@ -1,16 +1,17 @@
 from datetime import datetime
-
 from utils import add, subtract, multiply, divide
 
-# Print your name
 print("Name: Md Fahim Alom")
 
-# Print today's date
 today = datetime.now()
 print("Today's Date:", today.strftime("%Y-%m-%d"))
 
-# Use calculator functions
-print("Addition:", add(10, 5))
-print("Subtraction:", subtract(10, 5))
-print("Multiplication:", multiply(10, 5))
-print("Division:", divide(10, 0))
+# Take user input
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+
+print("\nResults:")
+print("Addition:", add(a, b))
+print("Subtraction:", subtract(a, b))
+print("Multiplication:", multiply(a, b))
+print("Division:", divide(a, b))
