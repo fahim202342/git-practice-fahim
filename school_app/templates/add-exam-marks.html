@@ -1,0 +1,26 @@
+{% extends 'master/base.html' %}
+
+
+{% block content %}
+<h1>ADD Exam Subject</h1>
+
+<form method="POST">
+    {% csrf_token %}
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Subject</label>
+    <input type="name" class="form-control" name="subject" id="exampleInputEmail1" aria-described="emailHelp">
+  </div>
+
+    <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Date</label>
+    <input type="date" class="form-control" name="date" id="exampleInputEmail1" aria-describedby="emailHelp">
+  </div>
+
+    <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Total Marks</label>
+    <input type="number" class="form-control" name="total_marks" id="exampleInputEmail1" aria-describedby="emailHelp">
+  </div>
+  <button type="submit" class="btn btn-primary">Add Subject</button>
+</form>
+
+{% endblock content %}

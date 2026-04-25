@@ -1,0 +1,32 @@
+{% extends 'master/base.html' %}
+
+
+{% block content %}
+<h1>Add Teacher</h1>
+<a href="{% url 'add_teacher' %}" class = "btn btn-primary">Add Teacher</a>
+
+<table class = "table table-striped">
+ <thead>
+    <tr>
+        <th>Name</th>
+        <th>Address</th>
+        <th>Email</th>
+    </tr>
+ </thead>
+<tbody>
+    
+    {% for teacher in teachers %}
+
+    <tr>
+        <td>{{teacher.name}}</td>
+        <td>{{teacher.address}}</td>
+        <td>{{teacher.email}}</td>
+    </tr>
+        
+    {% endfor %}
+        
+</tbody>
+
+</table>
+
+{% endblock content %}
